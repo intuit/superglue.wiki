@@ -3,7 +3,7 @@ Superglue Architecture
 
 Superglue is a collection of components which all contribute functionality to solving our core problems. In describing our architecture, we take special care to point out which components are clients and which are libraries, in order to clarify entry-points and extension-points of the system.
 
-![Superglue Architecture](.github/assets/Screen Shot 2020-10-01 at 9.55.28 AM.png)
+![Architecture](.github/assets/Screen Shot 2020-10-01 at 9.55.28 AM.png)
 
 ***
 
